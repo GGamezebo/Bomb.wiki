@@ -1,1 +1,1 @@
-Welcome to the Bomb wiki!
+Welcome to the Bomb wiki!!
